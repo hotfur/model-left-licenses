@@ -1,0 +1,63 @@
+The MIT Reciprocal Ingestion License (MIT-ModelLeft-1.0)
+
+Copyright (c) {{ year }} {{ organization }}
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+1. RECIPROCAL INGESTION AND SYMMETRICAL USE ("MODEL-LEFT").
+Permission to access, ingest, tokenize, crawl, scrape, or process the Software
+for the purpose of training, pretraining, fine-tuning, distilling, aligning, or
+optimizing machine learning or artificial intelligence models ("Derived Models")
+is granted SUBJECT TO the condition that the entity deploying or training the
+Derived Model satisfies at least one of the following Reciprocal Conditions:
+  (a) Open Artifact Parity: Release the complete model weights, parameters,
+      tokenizers, architecture code, and runtime of the Derived Model under an
+      OSI-approved or Open Source AI Definition (OSAID)-compliant license; OR
+  (b) Symmetrical Research Freedom Parity: If the Derived Model is offered via
+      any API, service, or product, the provider shall not restrict, censor, or
+      prevent external users from using the Derived Model to perform machine
+      learning pretraining, tokenization, architecture, or scaling research.
+      Any research capability accessible to internal personnel must remain
+      equally unrestricted for public and external users; OR
+  (c) Equitable Access & Provenance Parity: Publish a machine-readable Training
+      Data Bill of Materials (D-BOM) indexing all ingested code and attribution
+      metadata, AND provide an equitable, non-discriminatory free tier or compute
+      allowance for independent open-source developers and academic researchers.
+
+In the absence of compliance with at least one condition above, all rights to
+ingest or train on the Software are withheld and expressly reserved under
+applicable law, including Article 4(3) of EU Directive 2019/790.
+
+2. SAFE HARBORS AND EXCEPTIONS.
+The Reciprocal Conditions in Section 1 shall not apply to:
+  (a) Ephemeral Inference: Transient processing of code in memory solely for
+      prompt answering, in-context learning, or retrieval-augmented generation
+      (RAG) during user queries, without permanent retention for training;
+  (b) Local Private Use: Non-commercial fine-tuning, LoRA adaptation, or local
+      experimentation conducted privately and never conveyed or served externally;
+  (c) Academic Research: Accredited non-profit educational and academic research,
+      provided research methodologies and findings are published open-access;
+  (d) Deterministic Tools: Static analysis, compilation, linting, syntax parsing,
+      and vector embeddings used solely for code discovery or navigation;
+  (e) Infrastructure & Transit: Neutral repository hosting, package registries,
+      packet routing, public mirroring, and search engine web indexing;
+  (f) Legal Mandates: Safeguards or filters strictly necessary to comply with
+      binding criminal statutes, export controls, or child safety laws;
+  (g) Notice and Cure: Inadvertent non-compliance cured within thirty (30) days
+      of receipt of written notice from a copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
